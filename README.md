@@ -213,3 +213,9 @@ Block Explorer:     		sepolia.etherscan.io
 - [x] Build agreement, milestone, checkpoint, and transaction views
 - [x] Add Solidity and integration tests
 - [x] Deploy and test on a shared public network
+
+## Beginner documentation
+
+- [Project overview and architecture](docs/01-project-overview.md)
+- [Windows installation and configuration](docs/02-installation-guide.md)
+- [Usage, testing, troubleshooting and recovery](docs/03-usage-testing-recovery.md)
